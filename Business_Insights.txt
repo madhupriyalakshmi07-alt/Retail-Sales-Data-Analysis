@@ -1,0 +1,9 @@
+RETAIL SALES DATA ANALYSIS - BUSINESS INSIGHTS
+==============================================
+
+Total Sales: 2296195.59
+Total Profit: 286241.42
+Total Quantity Sold: 37820
+
+Highest Sales Category: Technology
+Highest Sales Region: West
